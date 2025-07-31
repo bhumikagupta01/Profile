@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhumika Gupta - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+        }
+        .section-title {
+            @apply text-3xl font-bold text-slate-800 mb-8 text-center;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300;
+        }
+        .tag {
+            @apply inline-block bg-sky-100 text-sky-800 text-xs font-semibold mr-2 mb-2 px-2.5 py-0.5 rounded-full;
+        }
+    </style>
+</head>
+<body class="text-slate-700">
+
+    <!-- Header & Hero Section -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-800">Bhumika Gupta</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#experience" class="hover:text-sky-600 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-sky-600 transition-colors">Projects</a>
+                <a href="#skills" class="hover:text-sky-600 transition-colors">Skills</a>
+                <a href="#contact" class="hover:text-sky-600 transition-colors">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <!-- Mobile menu button can be added here if needed -->
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <!-- Hero Section -->
+        <section id="hero" class="text-center py-16">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-slate-900 mb-2">Bhumika Gupta</h1>
+            <h2 class="text-3xl md:text-4xl font-bold text-sky-600 mb-6">Cybersecurity Enthusiast</h2>
+            <p class="text-lg md:text-xl text-slate-600 mb-8">Software Developer & Cloud Practitioner</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="mailto:bhumikag101@gmail.com" class="bg-sky-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-sky-700 transition-transform transform hover:scale-105">Contact Me</a>
+                <a href="https://www.linkedin.com/in/bhumikagupta25" target="_blank" class="bg-white text-slate-700 font-bold py-3 px-6 rounded-lg border-2 border-slate-300 hover:bg-slate-100 transition-transform transform hover:scale-105">LinkedIn</a>
+                <a href="https://github.com/bhumikagupta01" target="_blank" class="bg-white text-slate-700 font-bold py-3 px-6 rounded-lg border-2 border-slate-300 hover:bg-slate-100 transition-transform transform hover:scale-105">GitHub</a>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-16">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="space-y-8 max-w-4xl mx-auto">
+                <div class="card flex flex-col md:flex-row">
+                    <div class="md:w-1/4 mb-4 md:mb-0">
+                        <h3 class="text-xl font-bold text-slate-900">Cognizant</h3>
+                        <p class="text-slate-500">AWS Intern</p>
+                        <p class="text-sm text-slate-400">May 2025 - Present</p>
+                    </div>
+                    <div class="md:w-3/4 md:pl-6">
+                        <p>Engaged in projects involving SQL & Data Modeling, ETL & Data Warehousing, Unix & Shell Scripting, and Python & AWS, contributing to cloud-based solutions and data management tasks.</p>
+                    </div>
+                </div>
+                <div class="card flex flex-col md:flex-row">
+                    <div class="md:w-1/4 mb-4 md:mb-0">
+                        <h3 class="text-xl font-bold text-slate-900">STQC Pune</h3>
+                        <p class="text-slate-500">Software Tester Intern</p>
+                        <p class="text-sm text-slate-400">Oct 2024 - Apr 2025</p>
+                    </div>
+                    <div class="md:w-3/4 md:pl-6">
+                        <p>Applied GIGW standards for web project compliance. Utilized Burp Suite, Linux, and bWAPP for security testing and performed comprehensive functional testing on government web projects, documenting all findings.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16 bg-slate-100 -mx-6 px-6">
+            <h2 class="section-title">Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Travel Recommendation System</h3>
+                    <p class="mb-4">A full-stack AI travel planner with personalized recommendations using a hybrid ML model (Collaborative Filtering, Content-Based Filtering, RBM).</p>
+                    <div>
+                        <span class="tag">React.js</span><span class="tag">Flask</span><span class="tag">Python</span><span class="tag">REST APIs</span><span class="tag">Machine Learning</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">OS Hardening (Smart India Hackathon)</h3>
+                    <p class="mb-4">Developed an intuitive GUI-based system application for Ubuntu OS, offering security services like firewall management and secure boot configuration.</p>
+                     <div>
+                        <span class="tag">Linux</span><span class="tag">Bash Scripting</span><span class="tag">GUI</span><span class="tag">Security</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Web Vulnerability Scanner</h3>
+                    <p class="mb-4">A Python tool for automated detection of common web vulnerabilities, including SQL Injection (SQLi) and Cross-Site Scripting (XSS).</p>
+                     <div>
+                        <span class="tag">Python</span><span class="tag">Cybersecurity</span><span class="tag">SQLi</span><span class="tag">XSS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Certifications Section -->
+        <section id="skills" class="py-16">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Skills</h2>
+                    <div class="card space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Cybersecurity</h4>
+                            <p>Burp Suite, Metasploit, WireShark, OWASP, Hydra, SIEM, Gobuster, bWAPP, Kali Linux.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Frontend Development</h4>
+                            <p>React.js, JavaScript, HTML, CSS</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Cloud & DevOps</h4>
+                            <p>AWS</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Databases & SQL</h4>
+                            <p>MySQL, SQLite</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Programming Languages</h4>
+                            <p>Python, C++</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Certifications</h2>
+                    <div class="card">
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>Certified Ethical Hacker (CEH)</li>
+                            <li>ISC2 Certified in Cybersecurity (CC)</li>
+                            <li>SecOps (Certified Network Security Practitioner)</li>
+                            <li>AWS Beginner Certification</li>
+                            <li>Computer Networks (Cisco)</li>
+                            <li>Jr. Penetration Tester (TryHackMe)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Achievements -->
+        <section id="achievements" class="py-16 bg-slate-100 -mx-6 px-6">
+            <h2 class="section-title">Achievements & Publications</h2>
+            <div class="max-w-4xl mx-auto space-y-6">
+                <div class="card">
+                    <ul class="list-disc list-inside space-y-3">
+                        <li>Ranked in the <b>Top 3%</b> on TryHackMe, a global cybersecurity training platform.</li>
+                        <li>Successfully competed in <b>TCS HackQuest 2025</b>, a premier cybersecurity competition, clearing all rounds.</li>
+                        <li>Selected for the <b>NSS Republic Day Parade Camp</b> as one of 200 volunteers from across India.</li>
+                        <li>Ranked <b>66th among 10,000+ participants</b> in the Cyberstrome cybersecurity competition.</li>
+                        <li>Published research on travel recommendation systems at <b>ICCIML 2024</b> and <b>AEDC-2025</b>.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-slate-800 text-white">
+        <div class="container mx-auto px-6 py-10 text-center">
+            <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+            <p class="mb-6">I'm currently open to new opportunities. Feel free to reach out!</p>
+            <a href="mailto:bhumikag101@gmail.com" class="text-sky-300 text-lg hover:text-sky-200 transition-colors">bhumikag101@gmail.com</a>
+            <div class="flex justify-center space-x-6 mt-6">
+                <a href="https://www.linkedin.com/in/bhumikagupta25" target="_blank" class="hover:text-sky-300 transition-colors">LinkedIn</a>
+                <a href="https://github.com/bhumikagupta01" target="_blank" class="hover:text-sky-300 transition-colors">GitHub</a>
+                <a href="https://tryhackme.com/p/bhumikagupta" target="_blank" class="hover:text-sky-300 transition-colors">TryHackMe</a>
+            </div>
+            <p class="text-slate-400 mt-8 text-sm">&copy; 2025 Bhumika Gupta. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
