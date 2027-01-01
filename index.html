@@ -1,192 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bhumika Gupta - Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc; /* slate-50 */
-        }
-        .section-title {
-            @apply text-3xl font-bold text-slate-800 mb-8 text-center;
-        }
-        .card {
-            @apply bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300;
-        }
-        .tag {
-            @apply inline-block bg-sky-100 text-sky-800 text-xs font-semibold mr-2 mb-2 px-2.5 py-0.5 rounded-full;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bhumika Gupta - Cyber Security Analyst (SOC L1), specializing in Microsoft Sentinel, Defender XDR, KQL, threat hunting and incident response.">
+  <title>Bhumika Gupta | Cyber Security Analyst</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+    .section-title { @apply text-3xl font-bold text-slate-800 mb-8 text-center; }
+    .card { @apply bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow duration-300; }
+    .tag { @apply inline-block bg-sky-100 text-sky-800 text-xs font-semibold mr-2 mb-2 px-2.5 py-1 rounded-full; }
+    .eyebrow { letter-spacing: .12em; }
+  </style>
 </head>
-<body class="text-slate-700">
+<body class="bg-slate-50 text-slate-700">
+  <header class="bg-white/95 shadow-sm sticky top-0 z-20 backdrop-blur">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#hero" class="text-xl font-extrabold text-slate-900">Bhumika Gupta</a>
+      <div class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#experience" class="hover:text-sky-600">Experience</a>
+        <a href="#skills" class="hover:text-sky-600">Skills</a>
+        <a href="#education" class="hover:text-sky-600">Education</a>
+        <a href="#certifications" class="hover:text-sky-600">Certifications</a>
+        <a href="#achievements" class="hover:text-sky-600">Achievements</a>
+        <a href="#projects" class="hover:text-sky-600">Projects</a>
+        <a href="#contact" class="hover:text-sky-600">Contact</a>
+      </div>
+      <a href="mailto:bhumikag101@gmail.com" class="text-sm font-semibold text-sky-700 hover:text-sky-900">Contact</a>
+    </nav>
+  </header>
 
-    <!-- Header & Hero Section -->
-    <header class="bg-white shadow-md sticky top-0 z-10">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-2xl font-bold text-slate-800">Bhumika Gupta</a>
-            <div class="hidden md:flex space-x-6">
-                <a href="#experience" class="hover:text-sky-600 transition-colors">Experience</a>
-                <a href="#projects" class="hover:text-sky-600 transition-colors">Projects</a>
-                <a href="#skills" class="hover:text-sky-600 transition-colors">Skills</a>
-                <a href="#contact" class="hover:text-sky-600 transition-colors">Contact</a>
-            </div>
-            <div class="md:hidden">
-                <!-- Mobile menu button can be added here if needed -->
-            </div>
-        </nav>
-    </header>
-
-    <main class="container mx-auto px-6 py-12">
-        <!-- Hero Section -->
-        <section id="hero" class="text-center py-16">
-            <h1 class="text-5xl md:text-6xl font-extrabold text-slate-900 mb-2">Bhumika Gupta</h1>
-            <h2 class="text-3xl md:text-4xl font-bold text-sky-600 mb-6">Cybersecurity Enthusiast</h2>
-            <p class="text-lg md:text-xl text-slate-600 mb-8">Software Developer & Cloud Practitioner</p>
-            <div class="flex flex-wrap justify-center gap-4">
-                <a href="mailto:bhumikag101@gmail.com" class="bg-sky-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-sky-700 transition-transform transform hover:scale-105">Contact Me</a>
-                <a href="https://www.linkedin.com/in/bhumikagupta25" target="_blank" class="bg-white text-slate-700 font-bold py-3 px-6 rounded-lg border-2 border-slate-300 hover:bg-slate-100 transition-transform transform hover:scale-105">LinkedIn</a>
-                <a href="https://github.com/bhumikagupta01" target="_blank" class="bg-white text-slate-700 font-bold py-3 px-6 rounded-lg border-2 border-slate-300 hover:bg-slate-100 transition-transform transform hover:scale-105">GitHub</a>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="py-16">
-            <h2 class="section-title">Work Experience</h2>
-            <div class="space-y-8 max-w-4xl mx-auto">
-                <div class="card flex flex-col md:flex-row">
-                    <div class="md:w-1/4 mb-4 md:mb-0">
-                        <h3 class="text-xl font-bold text-slate-900">Cognizant</h3>
-                        <p class="text-slate-500">AWS Intern</p>
-                        <p class="text-sm text-slate-400">May 2025 - Present</p>
-                    </div>
-                    <div class="md:w-3/4 md:pl-6">
-                        <p>Engaged in projects involving SQL & Data Modeling, ETL & Data Warehousing, Unix & Shell Scripting, and Python & AWS, contributing to cloud-based solutions and data management tasks.</p>
-                    </div>
-                </div>
-                <div class="card flex flex-col md:flex-row">
-                    <div class="md:w-1/4 mb-4 md:mb-0">
-                        <h3 class="text-xl font-bold text-slate-900">STQC Pune</h3>
-                        <p class="text-slate-500">Software Tester Intern</p>
-                        <p class="text-sm text-slate-400">Oct 2024 - Apr 2025</p>
-                    </div>
-                    <div class="md:w-3/4 md:pl-6">
-                        <p>Applied GIGW standards for web project compliance. Utilized Burp Suite, Linux, and bWAPP for security testing and performed comprehensive functional testing on government web projects, documenting all findings.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="py-16 bg-slate-100 -mx-6 px-6">
-            <h2 class="section-title">Projects</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="card">
-                    <h3 class="text-xl font-bold text-slate-900 mb-2">Travel Recommendation System</h3>
-                    <p class="mb-4">A full-stack AI travel planner with personalized recommendations using a hybrid ML model (Collaborative Filtering, Content-Based Filtering, RBM).</p>
-                    <div>
-                        <span class="tag">React.js </span><span class="tag">Flask </span><span class="tag">Python </span><span class="tag">REST APIs </span><span class="tag">Machine Learning </span>
-                    </div>
-                </div>
-                <div class="card">
-                    <h3 class="text-xl font-bold text-slate-900 mb-2">OS Hardening (Smart India Hackathon)</h3>
-                    <p class="mb-4">Developed an intuitive GUI-based system application for Ubuntu OS, offering security services like firewall management and secure boot configuration.</p>
-                     <div>
-                        <span class="tag">Linux </span><span class="tag">Bash Scripting </span><span class="tag">GUI </span><span class="tag">Security </span>
-                    </div>
-                </div>
-                <div class="card">
-                    <h3 class="text-xl font-bold text-slate-900 mb-2">Web Vulnerability Scanner</h3>
-                    <p class="mb-4">A Python tool for automated detection of common web vulnerabilities, including SQL Injection (SQLi) and Cross-Site Scripting (XSS).</p>
-                     <div>
-                        <span class="tag">Python </span><span class="tag">Cybersecurity </span><span class="tag">SQLi </span><span class="tag">XSS </span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills & Certifications Section -->
-        <section id="skills" class="py-16">
-            <div class="grid md:grid-cols-2 gap-16">
-                <div>
-                    <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Skills</h2>
-                    <div class="card space-y-4">
-                        <div>
-                            <h4 class="font-bold text-lg">Cybersecurity</h4>
-                            <p>Burp Suite, Metasploit, WireShark, OWASP, Hydra, SIEM, Gobuster, bWAPP, Kali Linux.</p>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-lg">Frontend Development</h4>
-                            <p>React.js, JavaScript, HTML, CSS</p>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-lg">Cloud & DevOps</h4>
-                            <p>AWS</p>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-lg">Databases & SQL</h4>
-                            <p>MySQL, SQLite</p>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-lg">Programming Languages</h4>
-                            <p>Python, C++</p>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center">Certifications</h2>
-                    <div class="card">
-                        <ul class="list-disc list-inside space-y-2">
-                            <!-- <li>Certified Ethical Hacker (CEH)</li> -->
-                            <li>ISC2 Certified in Cybersecurity (CC)</li>
-                            <li>SecOps (Certified Network Security Practitioner)</li>
-                            <li>AWS Beginner Certification</li>
-                            <li>Computer Networks (Cisco)</li>
-                            <li>Jr. Penetration Tester (TryHackMe)</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Achievements -->
-        <section id="achievements" class="py-16 bg-slate-100 -mx-6 px-6">
-            <h2 class="section-title">Achievements & Publications</h2>
-            <div class="max-w-4xl mx-auto space-y-6">
-                <div class="card">
-                    <ul class="list-disc list-inside space-y-3">
-                        <li>Ranked in the <b>Top 3%</b> on TryHackMe, a global cybersecurity training platform.</li>
-                        <li>Successfully competed in <b>TCS HackQuest 2025</b>, a premier cybersecurity competition, clearing all rounds.</li>
-                        <li>Selected for the <b>NSS Republic Day Parade Camp</b> as one of 200 volunteers from across India.</li>
-                        <li>Ranked <b>66th among 10,000+ participants</b> in the Cyberstrome cybersecurity competition.</li>
-                        <li>Published research on travel recommendation systems at <b>ICCIML 2024</b> and <b>AEDC-2025</b>.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Contact & Footer -->
-    <footer id="contact" class="bg-slate-800 text-white">
-        <div class="container mx-auto px-6 py-10 text-center">
-            <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
-            <p class="mb-6">I'm currently open to new opportunities. Feel free to reach out!</p>
-            <a href="mailto:bhumikag101@gmail.com" class="text-sky-300 text-lg hover:text-sky-200 transition-colors">bhumikag101@gmail.com</a>
-            <div class="flex justify-center space-x-6 mt-6">
-                <a href="https://www.linkedin.com/in/bhumikagupta25" target="_blank" class="hover:text-sky-300 transition-colors">LinkedIn</a>
-                <a href="https://github.com/bhumikagupta01" target="_blank" class="hover:text-sky-300 transition-colors">GitHub</a>
-                <a href="https://tryhackme.com/p/bhumikagupta" target="_blank" class="hover:text-sky-300 transition-colors">TryHackMe</a>
-            </div>
-            <p class="text-slate-400 mt-8 text-sm">&copy; 2025 Bhumika Gupta. All rights reserved.</p>
+  <main>
+    <section id="hero" class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-20 md:py-28 text-center">
+        <p class="eyebrow text-xs md:text-sm font-bold uppercase text-sky-700 mb-4">Cybersecurity • Security Operations • Threat Hunting</p>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 mb-4">Bhumika Gupta</h1>
+        <h2 class="text-xl md:text-3xl font-bold text-sky-700 mb-6">Cyber Security Analyst (SOC L1)</h2>
+        <p class="max-w-3xl mx-auto text-base md:text-lg leading-relaxed text-slate-600 mb-8">
+          Cybersecurity professional at Tata Consultancy Services, supporting the British Council environment.
+          Experienced in Microsoft Sentinel, Microsoft Defender XDR, KQL-based detection tuning, security
+          investigations, threat hunting, and incident response.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="mailto:bhumikag101@gmail.com" class="bg-sky-700 text-white font-semibold py-3 px-6 rounded-lg hover:bg-sky-800">Email Me</a>
+          <a href="https://www.linkedin.com/in/bhumikagupta25" target="_blank" rel="noopener noreferrer" class="bg-white text-slate-700 font-semibold py-3 px-6 rounded-lg border border-slate-300 hover:bg-slate-100">LinkedIn</a>
+          <a href="https://tryhackme.com/p/bhumikagupta" target="_blank" rel="noopener noreferrer" class="bg-white text-slate-700 font-semibold py-3 px-6 rounded-lg border border-slate-300 hover:bg-slate-100">TryHackMe</a>
+          <a href="https://guptabhumika.netlify.app/" target="_blank" rel="noopener noreferrer" class="bg-white text-slate-700 font-semibold py-3 px-6 rounded-lg border border-slate-300 hover:bg-slate-100">Portfolio</a>
         </div>
-    </footer>
+        <div class="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-slate-500">
+          <span>Delhi, India</span>
+          <a href="tel:+917889710156" class="hover:text-sky-700">+91 7889710156</a>
+          <a href="mailto:bhumikag101@gmail.com" class="hover:text-sky-700">bhumikag101@gmail.com</a>
+        </div>
+      </div>
+    </section>
 
+    <section id="experience" class="max-w-6xl mx-auto px-6 py-16">
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="space-y-7 max-w-5xl mx-auto">
+        <article class="card">
+          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-slate-900">Tata Consultancy Services (TCS)</h3>
+              <p class="text-sky-700 font-semibold">Cyber Security Analyst (SOC L1)</p>
+              <p class="text-sm text-slate-500">Client: British Council · Noida, India</p>
+            </div>
+            <p class="text-sm font-semibold text-slate-500">December 2025 – Present</p>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-2 leading-relaxed">
+            <li>Monitor, triage, and investigate security alerts using <strong>Microsoft Sentinel, Microsoft Defender XDR, and Microsoft Entra ID</strong>.</li>
+            <li>Investigate phishing emails, suspicious authentication, malware detections, endpoint threats, and potential credential compromise across enterprise environments.</li>
+            <li>Develop and optimize <strong>Microsoft Sentinel Analytics Rules using KQL</strong>, improving detection accuracy and reducing false positives and duplicate incidents.</li>
+            <li>Perform threat hunting, IOC/IOA analysis, log correlation, and detection validation, leveraging the <strong>MITRE ATT&amp;CK</strong> framework to identify security gaps.</li>
+            <li>Leverage automation, AI-assisted tools, and scripting to streamline SOC workflows, automate routine reporting, and accelerate investigations.</li>
+            <li>Collaborate with client teams during active investigations, communicate incident findings, recommend remediation actions, and provide timely updates.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-slate-900">STQC, Pune</h3>
+              <p class="text-sky-700 font-semibold">Software Tester Intern</p>
+              <p class="text-sm text-slate-500">Ministry of Electronics and Information Technology · Pune, India</p>
+            </div>
+            <p class="text-sm font-semibold text-slate-500">October 2024 – April 2025</p>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-2 leading-relaxed">
+            <li>Performed functional and web application security testing of government websites in accordance with GIGW standards.</li>
+            <li>Used <strong>Burp Suite and Linux</strong>, applying OWASP Top 10 methodologies to assess web application security, identify vulnerabilities, and document findings with remediation recommendations.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="bg-slate-100 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <article class="card">
+            <h3 class="font-bold text-lg text-slate-900 mb-2">SIEM &amp; Security Platforms</h3>
+            <p>Microsoft Sentinel, Microsoft Defender XDR, Microsoft Defender for Endpoint (MDE), Microsoft Defender for Identity (MDI), Defender for Office 365, Defender for Cloud Apps, Microsoft Entra ID, Microsoft Azure.</p>
+          </article>
+          <article class="card">
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Cybersecurity &amp; SOC Operations</h3>
+            <p>Security Alert Monitoring &amp; Triage, Incident Investigation &amp; Response, Threat Hunting, Phishing Analysis, IOC/IOA Analysis, Detection Engineering, MITRE ATT&amp;CK, OWASP Top 10, Endpoint Security Monitoring.</p>
+          </article>
+          <article class="card">
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Programming, Querying &amp; Automation</h3>
+            <p>Python, C++, Java, JavaScript, Kusto Query Language (KQL), PowerShell, Bash, SQL.</p>
+          </article>
+          <article class="card">
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Offensive Security</h3>
+            <p>Web Application Security Testing, Burp Suite, Metasploit, Network Traffic Analysis (Wireshark), Linux Security &amp; Enumeration.</p>
+          </article>
+          <article class="card">
+            <h3 class="font-bold text-lg text-slate-900 mb-2">Development &amp; Infrastructure</h3>
+            <p>Flask, Docker, MySQL, SQLite, PostgreSQL.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="max-w-6xl mx-auto px-6 py-16">
+      <h2 class="section-title">Education</h2>
+      <div class="card max-w-4xl mx-auto">
+        <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-2">
+          <div>
+            <h3 class="text-xl font-bold text-slate-900">JSPM's Rajarshi Shahu College of Engineering, Pune</h3>
+            <p class="text-slate-600">Bachelor of Information Technology</p>
+            <p class="text-sm text-slate-500">Pune, Maharashtra</p>
+          </div>
+          <div class="md:text-right text-sm text-slate-500">
+            <p>November 2021 – June 2025</p>
+            <p class="font-semibold text-slate-700 mt-1">CGPA: 8.25</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="bg-slate-100 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="section-title">Certifications</h2>
+        <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div class="card flex items-start gap-3">
+            <span class="text-sky-700 text-xl">✓</span>
+            <p class="font-semibold text-slate-800">Microsoft Certified: Security Operations Analyst Associate (SC-200)</p>
+          </div>
+          <div class="card flex items-start gap-3">
+            <span class="text-sky-700 text-xl">✓</span>
+            <p class="font-semibold text-slate-800">ISC2 Certified in Cybersecurity (CC)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="max-w-6xl mx-auto px-6 py-16">
+      <h2 class="section-title">Achievements</h2>
+      <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6">
+        <article class="card">
+          <h3 class="font-bold text-slate-900 mb-2">NSS Republic Day Parade Camp (RDC)</h3>
+          <p>Selected to participate in the Republic Day Parade Camp.</p>
+        </article>
+        <article class="card">
+          <h3 class="font-bold text-slate-900 mb-2">CyberStorm</h3>
+          <p>Secured <strong>66th rank among 10,000 participants</strong> in a cybersecurity competition.</p>
+        </article>
+        <article class="card">
+          <h3 class="font-bold text-slate-900 mb-2">TCS HackQuest 2025</h3>
+          <p>Successfully cleared the cybersecurity competition.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Existing portfolio projects retained from the supplied portfolio code. -->
+    <section id="projects" class="bg-slate-100 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="card">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Travel Recommendation System</h3>
+            <p class="mb-4">An AI-based travel recommendation project using collaborative filtering, content-based filtering, and RBM techniques.</p>
+            <div><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Machine Learning</span></div>
+          </article>
+          <article class="card">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">OS Hardening – Smart India Hackathon</h3>
+            <p class="mb-4">Developed a GUI-based Ubuntu application offering security features such as firewall management and secure boot configuration.</p>
+            <div><span class="tag">Linux</span><span class="tag">Bash</span><span class="tag">Security</span></div>
+          </article>
+          <article class="card">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Web Vulnerability Scanner</h3>
+            <p class="mb-4">Developed a Python-based scanner to identify common web vulnerabilities, including SQL Injection and Cross-Site Scripting (XSS).</p>
+            <div><span class="tag">Python</span><span class="tag">SQLi</span><span class="tag">XSS</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-12 text-center">
+      <h2 class="text-3xl font-bold mb-3">Get in Touch</h2>
+      <p class="text-slate-300 mb-6">For cybersecurity opportunities and professional connections, feel free to reach out.</p>
+      <a href="mailto:bhumikag101@gmail.com" class="text-sky-300 text-lg font-semibold hover:text-sky-200">bhumikag101@gmail.com</a>
+      <div class="flex justify-center flex-wrap gap-6 mt-6 text-sm">
+        <a href="https://www.linkedin.com/in/bhumikagupta25" target="_blank" rel="noopener noreferrer" class="hover:text-sky-300">LinkedIn</a>
+        <a href="https://tryhackme.com/p/bhumikagupta" target="_blank" rel="noopener noreferrer" class="hover:text-sky-300">TryHackMe</a>
+        <a href="https://guptabhumika.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-300">Portfolio</a>
+      </div>
+      <p class="text-slate-500 mt-8 text-xs">&copy; 2027 Bhumika Gupta. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>
-
